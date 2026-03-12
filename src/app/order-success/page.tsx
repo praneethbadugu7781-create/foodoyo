@@ -8,7 +8,7 @@ function OrderSuccessContent() {
   return (
     <div className="max-w-lg mx-auto px-4 py-20 text-center">
       <CheckCircle className="w-20 h-20 text-green-accent mx-auto mb-6" />
-      <h1 className="font-serif text-3xl font-bold text-heading mb-3">Order Placed!</h1>
+      <h1 className="text-3xl font-bold text-heading mb-3">Order Placed!</h1>
       <p className="text-body mb-2">
         Your order has been sent to the restaurant successfully.
       </p>
@@ -36,7 +36,7 @@ function OrderSuccessContent() {
 
 export default function OrderSuccessPage() {
   return (
-    <Suspense fallback={<div className="py-20 text-center text-cream-faint">Loading...</div>}>
+    <Suspense fallback={<div className="py-20 text-center text-muted">Loading...</div>}>
       <OrderSuccessContent />
     </Suspense>
   );

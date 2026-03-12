@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { ShoppingCart, Menu, X, User, MapPin, Tag } from 'lucide-react';
 import { useCart } from '@/contexts/CartContext';
 import { useAuth } from '@/contexts/AuthContext';
+import { FoodoyoLogoHorizontal } from '@/components/logos/FoodoyoLogo';
 import { useState, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 
@@ -25,7 +26,7 @@ export default function Navbar() {
     { label: 'Browse Menu', href: '/restaurants' },
     { label: 'Special Offers', href: '/restaurants' },
     { label: 'Restaurants', href: '/restaurants' },
-    { label: 'Track Order', href: '/cart' },
+    { label: 'Track Order', href: '/track' },
   ];
 
   return (
@@ -56,13 +57,8 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-[70px]">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-2.5 shrink-0">
-              <div className="w-9 h-9 bg-primary rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-lg">F</span>
-              </div>
-              <span className="text-heading font-bold text-xl tracking-tight">
-                Foodoyo
-              </span>
+            <Link href="/" className="flex items-center shrink-0">
+              <FoodoyoLogoHorizontal height={36} className="text-heading" />
             </Link>
 
             {/* Desktop Nav */}

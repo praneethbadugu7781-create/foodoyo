@@ -13,7 +13,7 @@ export default function CartPage() {
     return (
       <div className="max-w-2xl mx-auto px-4 py-20 text-center">
         <span className="text-7xl block mb-6">🛒</span>
-        <h1 className="font-serif text-3xl font-bold text-heading mb-2">Your cart is empty</h1>
+        <h1 className="text-3xl font-bold text-heading mb-2">Your cart is empty</h1>
         <p className="text-body mb-8">
           Looks like you haven&apos;t added anything to your cart yet.
         </p>
@@ -35,7 +35,7 @@ export default function CartPage() {
           <ArrowLeft className="w-5 h-5" />
         </Link>
         <div>
-          <h1 className="font-serif text-3xl font-bold text-heading">Your Cart</h1>
+          <h1 className="text-3xl font-bold text-heading">Your Cart</h1>
           <p className="text-sm text-body mt-0.5">From {restaurantName}</p>
         </div>
       </div>
@@ -97,7 +97,7 @@ export default function CartPage() {
       </div>
 
       <div className="mt-6 bg-white rounded-2xl border border-black/[0.06] shadow-sm p-6">
-        <h3 className="font-serif font-bold text-heading text-lg mb-4">Bill Summary</h3>
+        <h3 className="font-bold text-heading text-lg mb-4">Bill Summary</h3>
         <div className="space-y-3 text-sm">
           <div className="flex justify-between text-body">
             <span>Item Total ({totalItems} items)</span>

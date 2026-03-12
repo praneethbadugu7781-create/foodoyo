@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { MapPin, Phone, Mail, ChevronRight, Facebook, Twitter, Instagram, Youtube } from 'lucide-react';
 import { useState } from 'react';
+import { FoodoyoLogoHorizontal } from '@/components/logos/FoodoyoLogo';
 
 export default function Footer() {
   const [email, setEmail] = useState('');
@@ -24,11 +25,8 @@ export default function Footer() {
 
           {/* Brand */}
           <div>
-            <Link href="/" className="flex items-center gap-2.5 mb-5">
-              <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-base">F</span>
-              </div>
-              <span className="text-white font-bold text-lg">Foodoyo</span>
+            <Link href="/" className="flex items-center mb-5">
+              <FoodoyoLogoHorizontal height={36} />
             </Link>
             <p className="text-sm text-white/50 leading-relaxed mb-5">
               Your go-to food delivery platform. Order from the best restaurants, fast and fresh.
@@ -55,7 +53,7 @@ export default function Footer() {
                 { label: 'Browse Menu', href: '/restaurants' },
                 { label: 'Special Offers', href: '/restaurants' },
                 { label: 'Restaurants', href: '/restaurants' },
-                { label: 'Track Order', href: '/cart' },
+                { label: 'Track Order', href: '/track' },
               ].map((link) => (
                 <li key={link.label}>
                   <Link href={link.href} className="group flex items-center gap-2 text-white/50 hover:text-primary transition-colors">

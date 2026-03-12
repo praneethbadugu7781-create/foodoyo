@@ -45,7 +45,7 @@ export default function PartnerPage() {
     return (
       <div className="max-w-lg mx-auto px-4 py-20 text-center">
         <CheckCircle className="w-20 h-20 text-green-accent mx-auto mb-6" />
-        <h1 className="font-serif text-3xl font-bold text-heading mb-3">Request Submitted!</h1>
+        <h1 className="text-3xl font-bold text-heading mb-3">Request Submitted!</h1>
         <p className="text-body mb-8">
           Thank you for your interest! We&apos;ll review your request and get back to you soon.
         </p>
@@ -58,7 +58,7 @@ export default function PartnerPage() {
       {/* Header */}
       <div className="text-center mb-10">
         <span className="text-5xl block mb-4">🤝</span>
-        <h1 className="font-serif text-3xl md:text-4xl font-bold text-heading mb-3">
+        <h1 className="text-3xl md:text-4xl font-bold text-heading mb-3">
           Partner with Foodoyo
         </h1>
         <p className="text-body max-w-lg mx-auto">
@@ -70,7 +70,7 @@ export default function PartnerPage() {
       <div className="grid md:grid-cols-2 gap-10">
         {/* Benefits */}
         <div>
-          <h2 className="font-serif text-xl font-bold text-heading mb-6">Why join us?</h2>
+          <h2 className="text-xl font-bold text-heading mb-6">Why join us?</h2>
           <div className="space-y-5">
             {[
               { icon: '📱', title: 'Get Orders on WhatsApp', desc: 'Receive customer orders directly on your WhatsApp number' },
@@ -93,7 +93,7 @@ export default function PartnerPage() {
         {/* Form */}
         <div>
           <form onSubmit={handleSubmit} className="bg-white rounded-2xl border border-black/[0.06] shadow-sm p-6 space-y-4">
-            <h2 className="font-serif text-xl font-bold text-heading mb-2">Register Your Restaurant</h2>
+            <h2 className="text-xl font-bold text-heading mb-2">Register Your Restaurant</h2>
 
             <div>
               <label className="flex items-center gap-2 text-xs font-semibold text-body mb-1">

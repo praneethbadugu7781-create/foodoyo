@@ -129,7 +129,7 @@ export default function ProfilePage() {
       {/* Profile Header */}
       <div className="bg-white rounded-2xl border border-black/[0.06] shadow-sm p-6 mb-6">
         <div className="flex items-center justify-between mb-6">
-          <h1 className="font-serif text-2xl font-bold text-heading">My Profile</h1>
+          <h1 className="text-2xl font-bold text-heading">My Profile</h1>
           <div className="flex gap-2">
             {profile?.is_admin && (
               <Link
@@ -240,7 +240,7 @@ export default function ProfilePage() {
 
       {/* Order History */}
       <div>
-        <h2 className="font-serif text-xl font-bold text-heading mb-4 flex items-center gap-2">
+        <h2 className="text-xl font-bold text-heading mb-4 flex items-center gap-2">
           <Package className="w-5 h-5" /> Order History
         </h2>
 

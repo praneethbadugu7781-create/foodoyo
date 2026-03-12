@@ -48,7 +48,7 @@ export default function CheckoutPage() {
     return (
       <div className="max-w-2xl mx-auto px-4 py-20 text-center">
         <span className="text-7xl block mb-6">🛒</span>
-        <h1 className="font-serif text-2xl font-bold text-heading mb-2">No items in cart</h1>
+        <h1 className="text-2xl font-bold text-heading mb-2">No items in cart</h1>
         <Link href="/restaurant/kartikeya-kkfc" className="text-primary font-semibold hover:text-primary-dark text-sm">
           Browse menu
         </Link>
@@ -60,7 +60,7 @@ export default function CheckoutPage() {
     return (
       <div className="max-w-2xl mx-auto px-4 py-20 text-center">
         <span className="text-7xl block mb-6">🔒</span>
-        <h1 className="font-serif text-2xl font-bold text-heading mb-2">Login Required</h1>
+        <h1 className="text-2xl font-bold text-heading mb-2">Login Required</h1>
         <p className="text-body mb-6">Please login to place your order</p>
         <Link
           href="/login?redirect=/checkout"
@@ -175,14 +175,14 @@ export default function CheckoutPage() {
           <ArrowLeft className="w-5 h-5" />
         </Link>
         <div>
-          <h1 className="font-serif text-3xl font-bold text-heading">Checkout</h1>
+          <h1 className="text-3xl font-bold text-heading">Checkout</h1>
           <p className="text-sm text-body mt-0.5">{restaurantName}</p>
         </div>
       </div>
 
       {/* Order Items Summary */}
       <div className="bg-white rounded-2xl border border-black/[0.06] shadow-sm p-5 mb-6">
-        <h3 className="font-serif font-bold text-heading mb-3">Order Summary</h3>
+        <h3 className="font-bold text-heading mb-3">Order Summary</h3>
         <div className="space-y-2">
           {items.map((item) => (
             <div key={item.menu_item.id} className="flex justify-between items-center text-sm">
@@ -201,7 +201,7 @@ export default function CheckoutPage() {
 
       {/* Customer Details */}
       <div className="bg-white rounded-2xl border border-black/[0.06] shadow-sm p-5 mb-6">
-        <h3 className="font-serif font-bold text-heading mb-4">Delivery Details</h3>
+        <h3 className="font-bold text-heading mb-4">Delivery Details</h3>
         <div className="space-y-4">
           <div>
             <label className="flex items-center gap-2 text-xs font-semibold text-body mb-1.5">
@@ -259,7 +259,7 @@ export default function CheckoutPage() {
 
       {/* Payment Method */}
       <div className="bg-white rounded-2xl border border-black/[0.06] shadow-sm p-5 mb-6">
-        <h3 className="font-serif font-bold text-heading mb-3">Payment Method</h3>
+        <h3 className="font-bold text-heading mb-3">Payment Method</h3>
         <div className="flex items-center gap-3 p-3 bg-gray-50 border border-black/[0.06] rounded-xl">
           <span className="text-2xl">💰</span>
           <div>
@@ -271,7 +271,7 @@ export default function CheckoutPage() {
 
       {/* Order Method */}
       <div className="bg-white rounded-2xl border border-black/[0.06] shadow-sm p-5 mb-8">
-        <h3 className="font-serif font-bold text-heading mb-4">How to send order?</h3>
+        <h3 className="font-bold text-heading mb-4">How to send order?</h3>
         <div className="grid grid-cols-2 gap-3">
           <button
             onClick={() => setOrderMethod('whatsapp')}
